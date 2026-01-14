@@ -1,0 +1,6 @@
+model_name,manufacturer,price_inr,payload_kg,flight_time_min,use_case
+DJI Mini 3,DJI,45000,0.25,38,Photography
+ideaForge Q4i,ideaForge,1500000,2.0,40,Surveillance
+Garuda Droni,Garuda Aerospace,350000,1.0,30,Agriculture
+Aarav UAV,Aarav Unmanned Systems,800000,1.5,35,Mapping
+Skylark Netra,Skylark Drones,1200000,2.5,45,Inspection

@@ -1,0 +1,10 @@
+The Directorate General of Civil Aviation (DGCA) regulates drone
+operations in India under the Drone Rules 2021.
+
+All drones must be registered on the Digital Sky platform.
+Operations near airports, military zones, and international borders
+are strictly prohibited.
+
+Remote pilots must hold a valid certification.
+The maximum allowed altitude is 120 meters.
+Violations can result in fines, confiscation, or suspension.

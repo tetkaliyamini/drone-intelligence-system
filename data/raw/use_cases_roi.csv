@@ -1,0 +1,5 @@
+use_case,initial_investment_inr,monthly_cost_inr,monthly_revenue_inr
+Agriculture Spraying,500000,50000,120000
+Infrastructure Inspection,800000,70000,180000
+Surveillance Services,1000000,90000,220000
+Delivery Services,1500000,120000,300000
